@@ -341,13 +341,13 @@ function App() {
               you're working on.
             </p>
 
-            <a href="mailto:hello@zairo.co.za" className="contact-email">
-              hello@zairo.co.za
+            <a href="mailto:Zairodigital@gmail.com" className="contact-email">
+              Zairodigital@gmail.com
               <span>↗</span>
             </a>
           </div>
 
-          <a href="mailto:hello@zairo.co.za" className="contact-button">
+          <a href="mailto:Zairodigital@gmail.com" className="contact-button">
             Start your project
             <span>↗</span>
           </a>
@@ -383,7 +383,9 @@ function App() {
 
           <div className="footer-column">
             <span>CONTACT</span>
-            <a href="mailto:hello@zairo.co.za">hello@zairo.co.za</a>
+            <a href="mailto:Zairodigital@gmail.com">
+              Zairodigital@gmail.com
+            </a>
             <span>South Africa</span>
           </div>
 
