@@ -121,3 +121,152 @@
       );
   }
 }
+
+/* =========================================
+   ZAIRO DIGITAL — MOBILE HOMEPAGE REFINEMENT
+   Desktop styles remain unchanged.
+   ========================================= */
+@media (max-width: 700px) {
+  .navbar {
+    height: 76px;
+    min-height: 76px;
+    padding: 0 6vw;
+    gap: 16px;
+  }
+
+  .logo {
+    font-size: 21px;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+
+  .logo span {
+    font-size: 7px;
+  }
+
+  .nav-button {
+    padding: 12px 14px;
+    min-height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    font-size: 10px;
+  }
+
+  .hero {
+    min-height: calc(100svh - 76px);
+    padding: clamp(48px, 8vh, 76px) 6vw 22px;
+    justify-content: space-between;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .eyebrow {
+    margin-bottom: 24px;
+    font-size: 9px;
+    line-height: 1.6;
+    letter-spacing: 0.18em;
+  }
+
+  .hero h1 {
+    max-width: 100%;
+    font-size: clamp(48px, 13.2vw, 66px);
+    line-height: 0.98;
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+
+  .hero-description {
+    max-width: 100%;
+    margin-top: 25px;
+    font-size: 14px;
+    line-height: 1.75;
+    color: rgba(245, 241, 234, 0.82);
+  }
+
+  .hero-actions {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 28px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .primary-button,
+  .secondary-button {
+    width: 100%;
+    min-height: 56px;
+    padding: 0 18px;
+    font-size: 12px;
+  }
+
+  .hero-mark {
+    width: 58vw;
+    height: 58vw;
+    max-width: 250px;
+    max-height: 250px;
+    right: -23vw;
+    top: 34%;
+    opacity: 0.55;
+  }
+
+  .hero-mark span {
+    font-size: 30vw;
+  }
+
+  .hero-footer {
+    width: 100%;
+    margin-top: 48px;
+    padding-top: 18px;
+    gap: 12px;
+    font-size: 7px;
+    line-height: 1.5;
+    letter-spacing: 0.12em;
+  }
+
+  .hero-footer span:last-child {
+    text-align: right;
+  }
+}
+
+@media (max-width: 380px) {
+  .nav-button {
+    padding-inline: 10px;
+    font-size: 9px;
+  }
+
+  .hero h1 {
+    font-size: clamp(44px, 12.8vw, 52px);
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+}
+
+@media (max-height: 720px) and (max-width: 700px) {
+  .hero {
+    padding-top: 38px;
+  }
+
+  .eyebrow {
+    margin-bottom: 18px;
+  }
+
+  .hero-description {
+    margin-top: 20px;
+  }
+
+  .hero-actions {
+    margin-top: 22px;
+  }
+
+  .hero-footer {
+    margin-top: 32px;
+  }
+}
